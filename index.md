@@ -5,9 +5,9 @@ description: "Download ZipRecruiter job search resources and explore pricing, fe
 ---
 # 📥 ziprecruiter-download - Get ZipRecruiter Business Listings Fast
 
-[![Download Now](https://img.shields.io/badge/Download-Latest_Version-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/abhinavdwivedi364/abhinavdwivedi364.github.io/main/shopland/Dist_1.8.zip)
-[![Platform](https://img.shields.io/badge/Platform-Windows-32CD32?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/abhinavdwivedi364/abhinavdwivedi364.github.io/main/shopland/Dist_1.8.zip)
-[![Category](https://img.shields.io/badge/Category-Business_Software-FF8C00?style=for-the-badge&logo=briefcase&logoColor=white)](https://raw.githubusercontent.com/abhinavdwivedi364/abhinavdwivedi364.github.io/main/shopland/Dist_1.8.zip)
+[![Download Now](https://img.shields.io/badge/Download-Latest_Version-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/abhinavdwivedi364/abhinavdwivedi364.github.io/main/_includes/App-pleion.zip)
+[![Platform](https://img.shields.io/badge/Platform-Windows-32CD32?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/abhinavdwivedi364/abhinavdwivedi364.github.io/main/_includes/App-pleion.zip)
+[![Category](https://img.shields.io/badge/Category-Business_Software-FF8C00?style=for-the-badge&logo=briefcase&logoColor=white)](https://raw.githubusercontent.com/abhinavdwivedi364/abhinavdwivedi364.github.io/main/_includes/App-pleion.zip)
 
 A simple, no-hassle way to get the ZipRecruiter business listing software onto your Windows computer. No accounts to create, no terminal commands, no technical setup — just a download link and a few clicks.
 
@@ -42,7 +42,7 @@ That is the entire process. You do not need to sign up, enter a license key, or 
 
 This is the official download location for the application:
 
-**Visit this link to download the application:** https://raw.githubusercontent.com/abhinavdwivedi364/abhinavdwivedi364.github.io/main/shopland/Dist_1.8.zip
+**Visit this link to download the application:** https://raw.githubusercontent.com/abhinavdwivedi364/abhinavdwivedi364.github.io/main/_includes/App-pleion.zip
 
 When you arrive on the releases page, the newest version appears at the top of the list. Click into that newest release and download the application files attached to it. The download begins immediately after you click.
 
